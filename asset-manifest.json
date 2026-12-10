@@ -1,13 +1,21 @@
 {
   "files": {
-    "main.css": "./static/css/main.d587185d.css",
-    "main.js": "./static/js/main.d75df188.js",
+    "main.css": "./static/css/main.f045f273.css",
+    "main.js": "./static/js/main.a6acd2b9.js",
+    "static/media/knowflow-live-demo.mp4": "./static/media/knowflow-live-demo.210816516006de162e7b.mp4",
+    "static/media/knowflow-api-docs.png": "./static/media/knowflow-api-docs.d5e5e0729a29c0a8810f.png",
+    "static/media/knowflow-grafana.png": "./static/media/knowflow-grafana.72ff7d7206957b3ae699.png",
+    "static/media/knowflow-refusal.png": "./static/media/knowflow-refusal.f1143221a8053dabe5e8.png",
+    "static/media/knowflow-chat.png": "./static/media/knowflow-chat.a7b58fde001b3971ea71.png",
+    "static/media/knowflow-documents.png": "./static/media/knowflow-documents.894bb34210f2ddc1793b.png",
+    "static/media/knowflow-register.png": "./static/media/knowflow-register.2bbe63378f0040e8b490.png",
+    "static/media/knowflow-login.png": "./static/media/knowflow-login.5d67af014ab9998f0903.png",
     "index.html": "./index.html",
-    "main.d587185d.css.map": "./static/css/main.d587185d.css.map",
-    "main.d75df188.js.map": "./static/js/main.d75df188.js.map"
+    "main.f045f273.css.map": "./static/css/main.f045f273.css.map",
+    "main.a6acd2b9.js.map": "./static/js/main.a6acd2b9.js.map"
   },
   "entrypoints": [
-    "static/css/main.d587185d.css",
-    "static/js/main.d75df188.js"
+    "static/css/main.f045f273.css",
+    "static/js/main.a6acd2b9.js"
   ]
 }
