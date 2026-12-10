@@ -13,6 +13,7 @@ function ProjectCard({project, index}) {
     <Reveal
       className={`project${flipped ? " project--flip" : ""}`}
       as="article"
+      index={index % 3}
     >
       <div className="project__visual">
         {project.gallery ? (

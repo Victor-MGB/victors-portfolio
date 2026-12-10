@@ -1,4 +1,4 @@
-import React from "react";
+﻿import React from "react";
 import Reveal from "./Reveal";
 import { profile } from "../data/portfolio";
 import { DownloadIcon, ArrowUpRightIcon, MailIcon } from "./icons";
@@ -35,7 +35,7 @@ function Terminal() {
         </TerminalLine>
         <TerminalLine>
           &nbsp;&nbsp;<span className="st">"role"</span>:{" "}
-          <span className="st">"Backend & AI Engineer"</span>,
+          <span className="st">"Backend &amp; AI Engineer"</span>,
         </TerminalLine>
         <TerminalLine>
           &nbsp;&nbsp;<span className="st">"focus"</span>: [
@@ -64,37 +64,37 @@ function Terminal() {
 }
 
 export default function Hero() {
+  const [firstName, ...restName] = profile.name.split(" ");
+
   return (
     <section className="hero" id="top">
       <div className="container">
         <div className="hero__grid">
           <div>
-            <Reveal>
+            <div className="hero-rise" style={{ "--d": "40ms" }}>
               <span className="hero__badge">
                 <span className="hero__badge-dot" />
                 {profile.openToWork
                   ? "Open to senior backend & AI roles"
                   : "Backend & AI Engineer"}
               </span>
-            </Reveal>
+            </div>
 
-            <Reveal delay={80}>
+            <div className="hero-rise" style={{ "--d": "120ms" }}>
               <h1>
-                {profile.name.split(" ")[0]}{" "}
-                <span style={{ color: "var(--text-secondary)" }}>
-                  {profile.name.split(" ").slice(1).join(" ")}
+                <span className="hero__name-line">{firstName}</span>
+                <span className="hero__name-line hero__name-line--muted">
+                  {restName.join(" ")}
                 </span>
               </h1>
-              <span className="hero__role">
-                {profile.roles.join(" · ")}
-              </span>
-            </Reveal>
+              <span className="hero__role">{profile.roles.join(" / ")}</span>
+            </div>
 
-            <Reveal delay={160}>
+            <div className="hero-rise" style={{ "--d": "220ms" }}>
               <p className="hero__lead">{profile.lead}</p>
-            </Reveal>
+            </div>
 
-            <Reveal delay={240}>
+            <div className="hero-rise" style={{ "--d": "320ms" }}>
               <div className="hero__cta">
                 <a className="btn btn--primary" href="#projects">
                   View Projects
@@ -114,18 +114,18 @@ export default function Hero() {
                   Contact Me
                 </a>
               </div>
-            </Reveal>
+            </div>
 
-            <Reveal delay={320}>
+            <div className="hero-rise" style={{ "--d": "420ms" }}>
               <div className="hero__meta">
-                <span className="chip">
+                <span className="hero__meta-item">
                   <span className="hero__badge-dot" />
                   {profile.location}
                 </span>
-                <span className="chip">Node.js · Python · PostgreSQL</span>
-                <span className="chip">LLMs · RAG · AI Agents</span>
+                <span className="hero__meta-item">Node.js / Python / PostgreSQL</span>
+                <span className="hero__meta-item">LLMs / RAG / AI Agents</span>
               </div>
-            </Reveal>
+            </div>
           </div>
 
           <Terminal />

@@ -1,6 +1,12 @@
 import React, { useEffect, useRef, useState } from "react";
 
-export default function Reveal({ children, className = "", delay = 0, as: Tag = "div" }) {
+export default function Reveal({
+  children,
+  className = "",
+  delay = 0,
+  index,
+  as: Tag = "div"
+}) {
   const ref = useRef(null);
   const [visible, setVisible] = useState(false);
 
@@ -29,11 +35,15 @@ export default function Reveal({ children, className = "", delay = 0, as: Tag = 
     return () => observer.disconnect();
   }, []);
 
+  const style = {};
+  if (typeof index === "number") style["--reveal-i"] = index;
+  if (delay) style.transitionDelay = `${delay}ms`;
+
   return (
     <Tag
       ref={ref}
-      className={`reveal${visible ? " is-visible" : ""} ${className}`}
-      style={delay ? { transitionDelay: `${delay}ms` } : undefined}
+      className={`reveal${visible ? " is-visible" : ""}${className ? ` ${className}` : ""}`}
+      style={Object.keys(style).length ? style : undefined}
     >
       {children}
     </Tag>
