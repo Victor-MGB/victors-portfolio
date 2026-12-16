@@ -175,7 +175,7 @@ export const experience = [
       "Built the send lifecycle end to end — tag detection → 5-minute grace window → tier selection → call → wallet debit → sheet write-back — proven by 7 PRD scenarios and 116 integration tests against real Postgres and Redis",
       "Implemented the asynchronous telephony engine with an Africa's Talking adapter, signed status webhooks, carrier voice documents and per-tier hang-up rules (Beep, PickCut, Fullcall)",
       "Shipped Clerk-backed auth with signed webhooks that mirror accounts and sessions, plus encrypted OAuth token storage for Google Sheets and OneDrive/Excel connections",
-      "Delivered Paystack subscriptions, an Asynq/Redis worker fleet, readiness probes for DB/Redis/queue/auth, and Swagger/OpenAPI docs in production"
+      "Delivered Paystack subscriptions, an Asynq/Redis worker fleet, readiness probes for DB/Redis/queue/auth, and OpenAPI-documented endpoints in production"
     ],
     stack: [
       "Go 1.26",
@@ -190,7 +190,6 @@ export const experience = [
       "Docker"
     ],
     links: {
-      docs: "https://blip-e98k.onrender.com/swagger/index.html",
       app: "https://bleecle.top"
     }
   },
@@ -203,7 +202,7 @@ export const experience = [
       "Designed the intent → execute → confirm → reconcile pipeline so PostgreSQL is the single source of financial truth and Redis/Celery only coordinate work",
       "Built FastAPI intent intake and webhook handling with idempotency keys minted with the intent and reused across every worker retry",
       "Integrated Paystack for money movement and Cowrywise for savings behind sealed adapters, with reconciliation sweeps and append-only audit events",
-      "Shipped the production API with OpenAPI docs alongside the Next.js web app, with reconciliation and audit on every execution path"
+      "Shipped the production API alongside the Next.js web app, with reconciliation and audit on every execution path"
     ],
     stack: [
       "Python",
@@ -217,7 +216,6 @@ export const experience = [
       "Docker"
     ],
     links: {
-      docs: "https://azapay.onrender.com/docs",
       app: "https://azapay-frontend.vercel.app"
     }
   },
@@ -247,8 +245,7 @@ export const experience = [
     ],
     links: {
       demo: "https://t.me/azadey_bot",
-      demoLabel: "Try the bot",
-      docs: "https://azadey.onrender.com/api-docs"
+      demoLabel: "Try the bot"
     }
   },
   {
